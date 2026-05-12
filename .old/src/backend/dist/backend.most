@@ -1,0 +1,22 @@
+// Version: 1.0.0
+type FeedbackEntry__271733681 =
+  {
+    category : Text;
+    comment : Text;
+    contactOk : Bool;
+    date : Text;
+    id : Nat;
+    npsScore : Nat;
+    starRating : Nat
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+actor {
+  stable entries :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?FeedbackEntry__271733681]];
+      var elementIndex : Nat__490723111
+    };
+  stable state : {var nextId : Nat}
+};

@@ -1,0 +1,17 @@
+type FeedbackEntry = 
+ record {
+   category: text;
+   comment: text;
+   contactOk: bool;
+   date: text;
+   id: nat;
+   npsScore: nat;
+   starRating: nat;
+ };
+service : {
+  /// Return all feedback entries, most recent first.
+  getAllFeedback: () -> (vec FeedbackEntry) query;
+  /// Submit new feedback. Returns the auto-assigned id.
+  submitFeedback: (starRating: nat, npsScore: nat, category: text, comment:
+   text, contactOk: bool, date: text) -> (nat);
+}

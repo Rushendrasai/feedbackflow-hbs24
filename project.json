@@ -1,0 +1,24 @@
+{
+  "overview": "FeedbackFlow is a mobile-first customer feedback collection app for service businesses. Customers rate their experience with stars, NPS score, category pills, and optional comments. Business owners access a password-protected admin dashboard to view all feedback and export as CSV.",
+  "features": [
+    "Star rating (1-5) with touch-friendly controls",
+    "NPS score (0-10) question",
+    "Category pill selector: Punctuality, Quality of Work, Fair Pricing, Communication",
+    "Optional comments textarea and contact permission toggle",
+    "Confetti celebration on 4-5 star submissions",
+    "Password-protected admin dashboard at /admin",
+    "CSV export of all feedback data",
+    "Top and bottom advertisement banner spaces",
+    "Header navigation and sticky footer with custom branding"
+  ],
+  "category": "productivity",
+  "tags": [
+    "feedback",
+    "survey",
+    "nps",
+    "admin-dashboard",
+    "csv-export",
+    "mobile-first"
+  ],
+  "last_updated": "2026-05-12T11:11:01.112Z"
+}
